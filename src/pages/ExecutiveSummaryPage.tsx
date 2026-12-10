@@ -96,7 +96,7 @@ export function ExecutiveSummaryPage() {
       <Card>
         <CardHeader>
           <CardTitle className="text-sm font-medium">
-            Estado de pago del mes — {data.totalClientesActivos} cocheras con cliente activo
+            Estado de pago del mes — {data.totalClientesActivos} miembros activos ({data.ocupadas} cocheras)
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
