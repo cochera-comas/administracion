@@ -12,6 +12,7 @@ import {
   Clock,
   ArrowLeftRight,
   FileText,
+  TrendingUp,
   LogOut,
 } from 'lucide-react'
 
@@ -25,6 +26,7 @@ const links = [
   { to: '/alquileres-hora', label: 'Alquileres x hora', icon: Clock },
   { to: '/movimientos', label: 'Movimientos', icon: ArrowLeftRight },
   { to: '/resumen-ejecutivo', label: 'Resumen ejecutivo', icon: FileText },
+  { to: '/proyeccion', label: 'Proyección anual', icon: TrendingUp },
 ]
 
 export function Sidebar() {
